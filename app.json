@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "FMDS Mobile",
+    "slug": "fmds-mobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "fmds",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#0F172A",
+      "resizeMode": "contain"
+    },
+    "ios": { "supportsTablet": false, "bundleIdentifier": "com.fmds.mobile" },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "package": "com.fmds.mobile"
+    },
+    "plugins": ["expo-router", "expo-secure-store", "expo-sqlite", "expo-splash-screen"],
+    "experiments": { "typedRoutes": true },
+    "extra": {
+      "env": "development"
+    }
+  }
+}
